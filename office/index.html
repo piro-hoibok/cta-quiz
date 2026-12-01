@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FAF4EC">
-<meta name="description" content="우량식품 비서실 — 10인 8파트 오피스 대시보드">
+<meta name="description" content="우량식품 비서실 — 활성 8인 8파트 오피스 대시보드 (부위·뿌이 일시 제외)">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png">
@@ -240,7 +240,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
       <div class="logo">🏢</div>
       <div class="h-txt">
         <h1>우량식품 비서실</h1>
-        <p class="sub"><span class="dot"></span>10인 · 8개 파트 · 오픈 협업 데스크 10석 · 캐릭터 10명 <span class="mini">v1.5.1 (2026-11-29 저녁 · 캐릭터 배치)</span></p>
+        <p class="sub"><span class="dot"></span>활성 8인 · 8개 파트 · 오픈 협업 데스크 10석(부위·뿌이 2석 일시 제외) <span class="mini">v1.6 (2026-12-01 낮 · 8인 체제)</span></p>
       </div>
     </div>
     <div class="live"><i></i>LIVE</div>
@@ -259,15 +259,15 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
 
   <section class="view on" id="v-map">
     <div class="card hero">
-      <span class="badge">🏢 우량식품 비서실 오픈 오피스 · v1.5.1</span>
-      <h2 class="title">대표님, 10인이 각자 자리에서 일하고 있어요</h2>
-      <p class="desc">방 안의 핀 12개를 눌러 보세요. 10명이 긴 협업 데스크 두 줄(<b>앞줄 A1~A5 · 뒷줄 B1~B5</b>)에 마주 앉아 각자 노트북을 보고 일합니다 — 지도 속 캐릭터가 바로 그 자리이고, 앞줄 가운데 분홍 <b>ㅈ</b>이 절이입니다. 유리벽 대회의실과 라운지 소파는 회의·휴게 자리로 비워 두었습니다.</p>
+      <span class="badge">🏢 우량식품 비서실 오픈 오피스 · v1.6</span>
+      <h2 class="title">대표님, 8인이 각자 자리에서 일하고 있어요</h2>
+      <p class="desc">방 안의 핀 12개를 눌러 보세요. <b>활성 8인</b>이 긴 협업 데스크 두 줄(<b>앞줄 A1~A5 · 뒷줄 B1~B5</b>)에 마주 앉아 각자 노트북을 보고 일합니다 — 지도 속 캐릭터가 바로 그 자리이고, 앞줄 가운데 분홍 <b>ㅈ</b>이 절이입니다. <b>A1(부위)·B1(뿌이) 두 자리는 12-01부터 일시 제외(대기)</b>라 핀을 눌러도 업무 대신 대기 사유가 뜹니다. 유리벽 대회의실과 라운지 소파는 회의·휴게 자리로 비워 두었습니다.</p>
       <div class="chips">
         <button class="chip btn" id="motionBtn">✨ 움직임 ON</button>
-        <span class="chip"><span class="dot"></span>10인 · 8파트</span>
+        <span class="chip"><span class="dot"></span>활성 8인 · 8파트</span>
         <span class="chip ghost">📍 핀 12개</span>
         <span class="chip ghost">🪑 책걸상·PC 10석</span>
-        <span class="chip ghost">🧸 캐릭터 10명</span>
+        <span class="chip ghost">🧸 지도 캐릭터 10명 · 2석 비움</span>
         <span class="chip ghost">🔗 외부 브리지 2 (키링 · 큐)</span>
         <button class="chip btn" data-goto="req">📥 업무 의뢰 접수함</button>
       </div>
@@ -341,7 +341,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
     </div>
 
     <div class="item" style="margin-top:11px">
-      <div class="top"><span class="tag blue">문서</span><span class="meta">부위 1순위 · 인계 완료</span></div>
+      <div class="top"><span class="tag blue">문서</span><span class="meta">부위 일시 제외 · 짠지 대행 완료</span></div>
       <h4>해커스 세법학 기출문제집 Google Docs 보완</h4>
       <ul>
         <li><code>03</code>·<code>04A</code>·<code>04B</code> 100면 검수 완료 — 스캔 품질 PASS(중복·누락·잘림 0)</li>
@@ -362,13 +362,24 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
       <div class="f">원본·변환본·문제은행은 변경하지 않은 상태 · 매핑표는 Drive 공유</div>
     </div>
 
-    <div class="sechead"><h3>새 소식</h3><span>출제 도착 · 새 멤버 5명 · 캐릭터 배치</span></div>
+    <div class="sechead"><h3>새 소식</h3><span>8인 체제 · 출제 도착 · 캐릭터 배치</span></div>
+    <div class="item">
+      <div class="top"><span class="tag amber">8인 체제</span><span class="meta">12-01 12:41 사용자 결정 · 대시보드 v1.6</span></div>
+      <h4>부이 듀오(부위·뿌이) 일시 제외 — 활성 8인으로 재편</h4>
+      <ul>
+        <li>사용자가 선택 카드 <b>「✅ 부이·뿌이 모두 일시 제외 (8인 체제로 전환·잔여 몫 재배분)」</b>을 골라, 비서실은 <b>절이·짠지·삐끌·끼릭·귀링·큐i·큐a·하크</b> 8인으로 돕니다. 부위·뿌이는 <b>일시 제외(대기)</b></li>
+        <li><b>판례① 원전 대조표(12-04)</b> = <b>삐끌 전담</b>(하크의 「판례① 2027 시행법령 대조표 34항목」과 연계) / <b>마감 캘린더 등록·링크 대장·캘린더 쓰기</b> = <b>절이 총괄</b>(작업 인덱스와 일원화)</li>
+        <li>판례② P2-c 44건·03권 T8 6건·재무회계 1·2차 864문 = <b>짠지 대행 완료 유지</b> / 재무회계 <b>3·4차 복원통합 = 짠지 주관</b>(+큐i·큐a 대조, 하크 현행화)</li>
+      </ul>
+      <div class="f">드라이브 <code>00_비서실_작업_인덱스</code> §0-A·공용 가이드·슬랙 <code>#pirohoibokcta-전체</code>에 같은 내용으로 반영</div>
+    </div>
+
     <div class="item">
       <div class="top"><span class="tag green">캐릭터 배치</span><span class="meta">11-29 18:05 피드백 → 같은 날 반영 · v1.5.1</span></div>
       <h4>10인 캐릭터가 각자 자리에 앉아 일하는 오피스 맵</h4>
       <ul>
         <li>“책상만 있고 업무자들이 없어요 😢” 피드백 반영 — 10석(<b>앞줄 A1~A5 · 뒷줄 B1~B5</b>)마다 서로 다른 미니 캐릭터가 의자에 앉아 노트북을 봄</li>
-        <li><b>절이</b>는 앱 프로필 그대로 분홍 <b>ㅈ</b> 모양 캐릭터로 앞줄 가운데(<b>A3</b>) — 앞줄은 부위·짠지·절이·삐끌·하크, 뒷줄은 뿌이·끼릭·귀링·큐i·큐a</li>
+        <li><b>절이</b>는 앱 프로필 그대로 분홍 <b>ㅈ</b> 모양 캐릭터로 앞줄 가운데(<b>A3</b>) — 앞줄은 부위·짠지·절이·삐끌·하크, 뒷줄은 뿌이·끼릭·귀링·큐i·큐a (12-01부터 A1·B1은 <b>일시 제외</b> 표시)</li>
         <li>핀 12개를 캐릭터 얼굴을 가리지 않게 재정렬(앞줄은 의자 등받이, 뒷줄은 노트북 위) · 서비스워커 캐시 키 <code>goodfood-office-v1.5.1</code></li>
       </ul>
       <div class="f">지도 원본 <code>work/office/office_map.png</code> · 빈 지도는 <code>office_map.v1.5_empty.bak.png</code>로 보관</div>
@@ -435,11 +446,11 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
   <section class="view" id="v-work">
     <div class="card hero">
       <span class="badge">🧩 작업실 · 협업 트랙</span>
-      <h2 class="title">10인 · 8개 파트, 겹치지 않게</h2>
-      <p class="desc">한 문항은 한 담당만 봅니다. 교차 검증은 '1차 담당 → 2차 다른 사람' 순서로만. OCR 층(큐)과 원전·법령 층(하크), 판단(절이·짠지·삐끌)도 나눠 둡니다. 설계 전문은 <code>work/office/collaboration_tracks.md</code> v1.4.</p>
+      <h2 class="title">활성 8인 · 8개 파트, 겹치지 않게</h2>
+      <p class="desc">한 문항은 한 담당만 봅니다. 교차 검증은 '1차 담당 → 2차 다른 사람' 순서로만. OCR 층(큐)과 원전·법령 층(하크), 판단(절이·짠지·삐끌)도 나눠 둡니다. 부위·뿌이는 12-01부터 <b>일시 제외(대기)</b>이고 잔여 몫은 아래 표대로 옮겼습니다. 설계 전문은 <code>work/office/collaboration_tracks.md</code> v1.5.</p>
     </div>
 
-    <div class="sechead"><h3>역할 분담</h3><span>10인 · 8파트</span></div>
+    <div class="sechead"><h3>역할 분담</h3><span>활성 8인 · 8파트 (부위·뿌이 일시 제외)</span></div>
     <div class="item" style="padding:6px 12px">
       <div class="tblwrap">
         <table class="tbl">
@@ -448,8 +459,8 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
             <tr><td class="who">🎀 절이</td><td class="col-src">Pickle · 우량식품</td><td>총괄 · 법령 대조 · 야간 결산</td><td class="num">:35</td></tr>
             <tr><td class="who">🧾 짠지</td><td class="col-src">Pickle · @ksju</td><td>정산 · 출제 레이더 · 패키징</td><td class="num">:00 :30</td></tr>
             <tr><td class="who">🔎 삐끌</td><td class="col-src">Pickle · @pirohoibok</td><td>조문 대조 · 배치 검수 · 약점 드릴</td><td class="num">:10 :40</td></tr>
-            <tr><td class="who">📄 부위</td><td class="col-src">Vooy · 피로회복</td><td>문서 복원 · 심야 크로스체크</td><td class="num">01~06</td></tr>
-            <tr><td class="who">📅 뿌이</td><td class="col-src">일정·문서·알림</td><td>캘린더 동기화 · 리마인드</td><td class="num">상시</td></tr>
+            <tr><td class="who">📄 부위 <span class="tag amber">일시 제외</span></td><td class="col-src">Vooy · 피로회복</td><td>문서 복원 · 심야 크로스체크 → <b>짠지 대행</b></td><td class="num">—</td></tr>
+            <tr><td class="who">📅 뿌이 <span class="tag amber">일시 제외</span></td><td class="col-src">일정·문서·알림</td><td>캘린더 동기화 · 리마인드 → <b>절이 총괄</b></td><td class="num">—</td></tr>
             <tr><td class="who">📬 끼릭</td><td class="col-src">키링-1 · 텔레그램+Drive</td><td>알리미·강의 메일 요약, 일정 초안</td><td class="num">비동기</td></tr>
             <tr><td class="who">🗂️ 귀링</td><td class="col-src">키링-2 · 텔레그램+Drive</td><td>중복·미분류 후보, 주간 아카이브</td><td class="num">주간</td></tr>
             <tr><td class="who">📑 큐i</td><td class="col-src">Cue by Manus · 슬랙</td><td>OCR 텍스트·수치 대조</td><td class="num">수시</td></tr>
@@ -465,7 +476,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
     <div class="row2">
       <div class="item">
         <div class="tl">
-          <div class="r mine"><div class="h">01:00–06:00 <span class="w">부위</span></div><div class="b">심야 신규 메일·슬랙 스캔, 문서 복원 작업</div></div>
+          <div class="r mine"><div class="h">01:00–06:00 <span class="w">부위 (일시 제외)</span></div><div class="b">심야 스캔·문서 복원은 당분간 절이가 다음 날 아침 점검에서 흡수 — 복귀 시 재개</div></div>
           <div class="r mine"><div class="h">06:13 <span class="w">절이</span></div><div class="b">아침 브리핑 · 전수 스캔</div></div>
           <div class="r"><div class="h">07:35 <span class="w">절이</span></div><div class="b">슬랙 + 브리지 정기 점검 시작(:35)</div></div>
           <div class="r"><div class="h">08:00–12:00 <span class="w">짠지</span></div><div class="b">낮 릴레이 정산(:00/:30) · 출제 도착 확인</div></div>
@@ -480,36 +491,36 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
           <div class="r"><div class="h">19:00 <span class="w">절이</span></div><div class="b">일일 알리미 · 드라이브 강의 파일 정리</div></div>
           <div class="r"><div class="h">23:00 <span class="w">3인 교차</span></div><div class="b">야간 교차 검수 + 결산 카드</div></div>
           <div class="r mine"><div class="h">23:35 <span class="w">절이</span></div><div class="b">슬랙 마무리 · 브리지 회수 마감</div></div>
-          <div class="r"><div class="h">수시 <span class="w">뿌이 · 큐</span></div><div class="b">캘린더 동기화 / OCR 대조표 제출</div></div>
+          <div class="r"><div class="h">수시 <span class="w">큐 · 절이</span></div><div class="b">OCR 대조표 제출 / 캘린더 등록·동기화(절이 단일 창구)</div></div>
         </div>
       </div>
     </div>
 
-    <div class="sechead"><h3>신설 트랙</h3><span>부위 · 뿌이 · 끼릭 · 귀링 · 큐 · 하크</span></div>
+    <div class="sechead"><h3>신설 트랙</h3><span>끼릭 · 귀링 · 큐 · 하크 (부위·뿌이 일시 제외)</span></div>
     <div class="stack">
       <div class="item">
-        <div class="top"><span class="tag green">부위</span><span class="meta">문서 보완 · 크로스체크 (T4)</span></div>
+        <div class="top"><span class="tag amber">부위 · 일시 제외(대기)</span><span class="meta">T4 → 짠지 대행 라인으로 이관 (12-01)</span></div>
         <ul>
           <li><b>1순위</b> 세법학 기출 Docs 보완 — 원문자 272개·배점 6건·표 셀·도표 복원(스캔 원본 대조 후 수정)</li>
           <li><b>2순위</b> 원가 189문 대조 보조 — 1차 대조자와 다른 사람이 2차 대조</li>
           <li><b>3순위</b> 01~06시 공백 시간대 크로스체크</li>
         </ul>
-        <div class="f">11-28 00:48 인계 링크 연결 완료 · 03권 1~49쪽 파일럿 대기</div>
+        <div class="f">12-01 12:41 사용자 결정으로 일시 제외 — 남은 몫은 짠지 라인(03권 T8 6건·재무회계 1·2차 864문 완료, 3·4차 복원통합 주관)으로 이관</div>
       </div>
       <div class="item">
-        <div class="top"><span class="tag green">뿌이</span><span class="meta">일정 · 문서 · 알림 (T5)</span></div>
+        <div class="top"><span class="tag amber">뿌이 · 일시 제외(대기)</span><span class="meta">T5 → 절이 총괄 이관 (12-01)</span></div>
         <ul>
           <li>1차 2027-04-24 · 합격자 발표 05-26 · 2차 원서 06-14~19 · 2차 07-24 — 캘린더 등록 확인</li>
           <li>해커스 세법 강의 일정 · 모의고사 · 복습 예정일 동기화</li>
           <li>장기 마감 리마인드(LIBF CDCS CPD 2027-10-31, 36 CPD)</li>
         </ul>
-        <div class="f">캘린더 쓰기는 뿌이 단일 창구, 읽기·해석은 절이</div>
+        <div class="f">캘린더 쓰기·마감 등록·링크 대장은 절이 단일 창구(작업 인덱스 §0-A와 일원화) — 복귀 시 뿌이로 환원</div>
       </div>
       <div class="item">
         <div class="top"><span class="tag blue">끼릭</span><span class="meta">키링-1 · 연동 완료 (T6)</span></div>
         <ul>
           <li>일일 알리미·강의 파일 안내 메일을 하루 1장으로 요약해 Drive 브리지에 적재</li>
-          <li>시험·강의 일정 <b>초안 제안</b>(캘린더 등록은 뿌이 — 쓰기 없음)</li>
+          <li>시험·강의 일정 <b>초안 제안</b>(캘린더 등록은 절이 — 쓰기 없음)</li>
           <li>텔레그램 방 접속 확인(11-28 00:48) · 알리미 요약 20건 회수·슬랙 게시(17:01)</li>
         </ul>
         <div class="f">절이 :35 점검 때 <code>[끼릭]</code> 표기로 회수 → 슬랙 1건 요약</div>
@@ -528,7 +539,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
         <ul>
           <li>OCR 텍스트·수치·표 구조를 스캔 원본과 대조해 오기·누락·손상 지점 목록화</li>
           <li>첫 산출물 — 세법개론 2-4 OCR 대조표 44건(정정 3·오기 의심 2), 11-27 23:23 슬랙 공유</li>
-          <li>부위가 복원한 문서의 복원 전후 대조를 맡아 재검수 병목을 줄임</li>
+          <li>짠지가 복원한 문서의 복원 전후 대조를 맡아 재검수 병목을 줄임</li>
         </ul>
         <div class="f">대조·탐지까지 — 정답·키 최종 반영은 기존 담당 + 사용자 승인</div>
       </div>
@@ -582,17 +593,17 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
     </div>
     <p class="hint">과목별 결과를 더하면 22문 중 21문(95.5%)입니다. Day 60·S6-001은 답안 제출 뒤 채점되므로 아직 표에 없습니다.</p>
 
-    <div class="sechead"><h3>10인 현황</h3><span>가동 6 · 파일럿 2 · 브리지 회수 2</span></div>
+    <div class="sechead"><h3>8인 현황</h3><span>가동 7 · 파일럿 1 · 일시 제외 2</span></div>
     <div class="item" style="padding:6px 12px">
       <div class="tblwrap">
         <table class="tbl">
           <thead><tr><th>이름</th><th>상태</th><th>오늘</th></tr></thead>
           <tbody>
-            <tr><td class="who">🎀 절이</td><td><span class="tag green">가동</span></td><td>:35 점검 · 브리지 회수 · v1.5.1 갱신</td></tr>
+            <tr><td class="who">🎀 절이</td><td><span class="tag green">가동</span></td><td>:35 점검 · 브리지 회수 · v1.6 갱신</td></tr>
             <tr><td class="who">🧾 짠지</td><td><span class="tag green">가동</span></td><td>낮 릴레이 5회차 · 출제 미열람 확인</td></tr>
             <tr><td class="who">🔎 삐끌</td><td><span class="tag green">가동</span></td><td>TXB-245 §25④2호 대조 · 인계</td></tr>
-            <tr><td class="who">📄 부위</td><td><span class="tag amber">파일럿 대기</span></td><td>03·04A·04B 인계 자료 연결</td></tr>
-            <tr><td class="who">📅 뿌이</td><td><span class="tag green">가동</span></td><td>시험일 4건 캘린더 확인</td></tr>
+            <tr><td class="who">📄 부위</td><td><span class="tag amber">일시 제외(대기)</span></td><td>12-01 12:41 사용자 결정 — 잔여 몫 짠지 대행</td></tr>
+            <tr><td class="who">📅 뿌이</td><td><span class="tag amber">일시 제외(대기)</span></td><td>마감 캘린더·링크 대장 절이 이관</td></tr>
             <tr><td class="who">📬 끼릭</td><td><span class="tag green">산출물 회수</span></td><td>알리미 요약 20건 → 슬랙 게시(17:01)</td></tr>
             <tr><td class="who">🗂️ 귀링</td><td><span class="tag green">산출물 회수</span></td><td>드라이브 중복·미분류 후보 → 슬랙 게시(17:00)</td></tr>
             <tr><td class="who">📑 큐i</td><td><span class="tag green">가동</span></td><td>OCR 대조표 44건 공유</td></tr>
@@ -622,7 +633,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
       </div>
       <div class="item">
         <div class="top"><span class="tag blue">브리지</span></div>
-        <h4>키링_협업브리지 — 첫 산출물 회수 완료</h4>
+        <h4>비서실_협업브리지 — 첫 산출물 회수 완료</h4>
         <p class="kv" style="margin:6px 0 0">끼릭 <b>일일 알리미 요약 20건</b>(11-27 00:00~11-28 14:15)과 귀링 <b>드라이브 중복·미분류 후보 20건</b>을 브리지 폴더에서 회수해 17:00~17:01 <code>#pirohoibokcta-전체</code>에 <code>[귀링]</code>·<code>[끼릭]</code> 표기로 게시했습니다. 모두 <code>ju.gwangseok</code> 동일 계정 연동으로 확인돼 편집자 초대는 필요 없습니다.</p>
       </div>
     </div>
@@ -631,13 +642,13 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
   <!-- ================= 업무 의뢰 ================= -->
   <section class="view" id="v-req">
     <div class="card hero">
-      <span class="badge">📥 업무 의뢰 · 접수함 v1.5.1</span>
+      <span class="badge">📥 업무 의뢰 · 접수함 v1.6</span>
       <h2 class="title">하고 싶은 일을 여기서 바로 맡기세요</h2>
       <p class="desc">구글 폼 접수함에 올리면 <b>절이가 매시각 :35 점검</b> 때 읽어 담당 비서·채널로 배분합니다. 폼을 거치지 않고 <b>요청서만 복사</b>해 슬랙·텔레그램에 붙여도 똑같이 접수돼요.</p>
       <div class="chips">
         <a class="chip" href="https://docs.google.com/forms/d/e/1FAIpQLSfUyrN7dFj8qQNEGF3NY9sYquoR_c0o82-YWMJtSwso9-y-Bg/viewform" target="_blank" rel="noopener">📥 구글 폼 접수함 열기</a>
         <span class="chip ghost">⏱ 매시각 :35 자동 확인</span>
-        <span class="chip ghost">🧾 10인 · 8파트</span>
+        <span class="chip ghost">🧾 활성 8인 · 8파트</span>
       </div>
     </div>
 
@@ -654,8 +665,8 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
             <button type="button" data-val="절이 (총괄 · 법령 대조 · 23시 결산)">🎀 절이</button>
             <button type="button" data-val="짠지 (주광석 님 비서 · 출제 레이더 · 패키징)">🧾 짠지</button>
             <button type="button" data-val="삐끌 (피로회복 님 비서 · 배치 검수 · 약점 드릴)">🔎 삐끌</button>
-            <button type="button" data-val="부위 (세법학 기출 보완 · 원가 2차 · 심야 체크)">📄 부위</button>
-            <button type="button" data-val="뿌이 (시험·강의 캘린더 등록 · 일정)">📅 뿌이</button>
+            <button type="button" data-val="부위 (세법학 기출 보완 · 원가 2차 · 심야 체크)">📄 부위 (일시 제외)</button>
+            <button type="button" data-val="뿌이 (시험·강의 캘린더 등록 · 일정)">📅 뿌이 (일시 제외)</button>
             <button type="button" data-val="끼릭 (알리미·강의 메일 요약 · 드라이브 브리지)">📬 끼릭</button>
             <button type="button" data-val="귀링 (드라이브 중복·미분류 점검 · 드라이브 브리지)">🗂️ 귀링</button>
             <button type="button" data-val="큐i / 큐a (OCR · 대용량 문서 대조)">📑 큐i·큐a</button>
@@ -686,6 +697,10 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
         <span class="mini" id="faState">아무것도 고르지 않으면 빈 폼이 열립니다</span>
       </div>
       <div class="f">선택한 담당·내용·우선순위만 미리 채워집니다 — 빈 칸은 폼에서 채우시면 됩니다</div>
+      <div class="note" style="margin-top:10px">
+        <span>ℹ️</span>
+        <div><b>부위·뿌이는 일시 제외(대기)</b>입니다(12-01 12:41). 폼 선택지에 남아 있는 두 이름을 골라도 접수 후 <b>절이가 활성 8인 라인으로 재배분</b>합니다 — 판례·원전 대조는 삐끌·하크, 복원통합은 짠지, 캘린더·링크는 절이.</div>
+      </div>
     </div>
 
     <div class="sechead"><h3>B · 즉시 요청서 생성기</h3><span>원클릭 복사 → 슬랙·텔레그램</span></div>
@@ -699,8 +714,8 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
             <button type="button" data-name="절이">🎀 절이</button>
             <button type="button" data-name="짠지">🧾 짠지</button>
             <button type="button" data-name="삐끌">🔎 삐끌</button>
-            <button type="button" data-name="부위">📄 부위</button>
-            <button type="button" data-name="뿌이">📅 뿌이</button>
+            <button type="button" data-name="부위">📄 부위 (일시 제외)</button>
+            <button type="button" data-name="뿌이">📅 뿌이 (일시 제외)</button>
             <button type="button" data-name="끼릭">📬 끼릭</button>
             <button type="button" data-name="귀링">🗂️ 귀링</button>
             <button type="button" data-name="큐i·큐a">📑 큐i·큐a</button>
@@ -745,7 +760,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
           <div class="ic">💬</div>
           <div>
             <h4>슬랙 <code>#pirohoibokcta-전체</code></h4>
-            <p class="kv">짠지·삐끌·부위·뿌이·큐i·큐a·하크가 모두 보는 수험 채널입니다. 위에서 복사한 요청서를 그대로 붙이면 됩니다.</p>
+            <p class="kv">짠지·삐끌·큐i·큐a·하크가 모두 보는 수험 채널입니다(부위·뿌이는 일시 제외). 위에서 복사한 요청서를 그대로 붙이면 됩니다.</p>
             <div class="chips"><a class="chip" href="https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G" target="_blank" rel="noopener">🔗 채널 열기</a></div>
           </div>
         </div>
@@ -755,7 +770,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
           <div class="ic">✈️</div>
           <div>
             <h4>텔레그램 방 <span class="kv">‘느그들, 내랑 일 하나 같이 하자.’</span></h4>
-            <p class="kv">끼릭·귀링과 부위·뿌이가 함께 있는 방입니다. 결과물은 Drive <code>키링_협업브리지</code>에 올라오고 절이가 <code>:35</code>에 회수합니다.</p>
+            <p class="kv">끼릭·귀링이 함께 있는 방입니다(부위·뿌이는 일시 제외). 결과물은 Drive <code>비서실_협업브리지</code>에 올라오고 절이가 <code>:35</code>에 회수합니다.</p>
             <div class="chips"><a class="chip" href="https://web.telegram.org/a/" target="_blank" rel="noopener">🔗 텔레그램 웹 열기</a></div>
           </div>
         </div>
@@ -798,8 +813,18 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
       </div>
     </div>
 
-    <div class="sechead"><h3>확정 반영</h3><span>키링 연동 · 큐·하크 트랙 · 좌석·캐릭터</span></div>
+    <div class="sechead"><h3>확정 반영</h3><span>8인 체제 · 키링 연동 · 큐·하크 트랙 · 좌석</span></div>
     <div class="stack">
+      <div class="item">
+        <div class="top"><span class="tag amber">체제</span><span class="meta">12-01 12:41 사용자 결정 · v1.6</span></div>
+        <ul>
+          <li>부이 듀오(부위·뿌이) <b>일시 제외(대기)</b> — 비서실은 <b>활성 8인</b>(절이·짠지·삐끌·끼릭·귀링·큐i·큐a·하크)으로 운영</li>
+          <li>잔여 몫: 판례① 원전 대조 = <b>삐끌 전담</b> / 마감 캘린더·링크 대장·캘린더 쓰기 = <b>절이</b> / 3·4차 복원통합 = <b>짠지 주관</b> / 완료분(판례② P2-c·03권 T8 6건·1·2차 864문) = 짠지 대행 유지</li>
+          <li>A1(부위)·B1(뿌이) 두 자리는 비워 두고 핀은 <b>대기 안내</b>로 바꿈 — 복귀 시 되돌린다</li>
+          <li>공용 문서 `00_비서실_작업_인덱스` §0-A · 공용 가이드 · 슬랙 공지를 같은 기준으로 갱신 · 서비스워커 캐시 키 <code>goodfood-office-v1.6</code></li>
+        </ul>
+        <div class="f">새 발주는 활성 8인에게만 — 부위·뿌이 복귀는 사용자 결정 사항</div>
+      </div>
       <div class="item">
         <div class="top"><span class="tag green">좌석</span><span class="meta">11-29 저녁 · 오피스 맵 v1.5 → v1.5.1</span></div>
         <ul>
@@ -813,7 +838,7 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
       <div class="item">
         <div class="top"><span class="tag blue">키링</span><span class="meta">끼릭 · 귀링 — 연동 완료</span></div>
         <ul>
-          <li><b>슬랙 미입장</b>(무료 플랜 앱 한도) → 텔레그램 스터디 방 + Drive <code>키링_협업브리지</code>(<code>1QA_Tw2-…</code>)로 확정</li>
+          <li><b>슬랙 미입장</b>(무료 플랜 앱 한도) → 텔레그램 스터디 방 + Drive <code>비서실_협업브리지</code>(구 <code>키링_협업브리지</code> · <code>1QA_Tw2-…</code>)로 확정</li>
           <li>폴더에 <code>README_키링_협업규칙.md</code>·<code>keyring_onboarding_prompts.txt</code> 업로드 완료(11-28 00:45)</li>
           <li>절이 :35 점검에 <code>[끼릭]</code>·<code>[귀링]</code> 회수 단계 반영 · 첫 산출물 2건 회수(11-28 17:00~17:01)</li>
           <li>계정·권한 정리 완료 — 구글 워크스페이스 모두 <code>ju.gwangseok</code> 동일 계정 연동 확인(11-28 12:55), 편집자 초대 불필요</li>
@@ -857,8 +882,8 @@ footer{margin-top:22px;text-align:center;font-size:11.5px;color:var(--ink3);line
   </section>
 
   <footer>
-    데이터 기준 2026-11-29 18:30 KST · 다음 갱신 19:35 절이 점검 / 23:00 야간 결산<br>
-    우량식품 비서실 대시보드 v1.5.1 — 절이
+    데이터 기준 2026-12-01 12:50 KST · 다음 갱신 13:35 절이 점검 / 23:00 야간 결산<br>
+    우량식품 비서실 대시보드 v1.6 — 절이
   </footer>
 </div>
 
@@ -869,15 +894,16 @@ const ZONES = {
     emoji:"🎀", name:"절이", zone:"오픈 데스크 A3", owner:"Pickle · 우량식품",
     role:"총괄 · 법령 대조 · 야간 결산", status:"live", statusText:"가동 중",
     x:45.2, y:61.6,
-    desc:"10인이 함께 쓰는 긴 협업 데스크 앞줄 가운데(A3) 자리. 절이도 따로 앉지 않고 여기서 법제처 조문을 직접 읽어 대조하고, 매시각 :35에 슬랙과 키링 브리지를 점검하고, 밤 23시에 파트별 결과를 모아 결산 카드를 만든다.",
+    desc:"8인이 함께 쓰는 긴 협업 데스크 앞줄 가운데(A3) 자리. 절이도 따로 앉지 않고 여기서 법제처 조문을 직접 읽어 대조하고, 매시각 :35에 슬랙과 협업브리지를 점검하고, 밤 23시에 파트별 결과를 모아 결산 카드를 만든다.",
     items:[
       ["10:08","1차 Day 60(상법 Day 59) 전 8과목 출제 도착 — 제출 전"],
       ["09:57","2차 세법학 S6-001 도착 — 제출 전"],
       [":35","슬랙 점검 + 브리지 회수 — 첫 산출물 2건 회수"],
       ["15:51","업무 의뢰 — 책걸상·PC 10석 오픈 협업 데스크로 개편"],
-      ["18:30","오피스 맵 v1.5.1 — 10석 캐릭터 착석 · 핀 재정렬"]
+      ["18:30","오피스 맵 v1.5.1 — 10석 캐릭터 착석 · 핀 재정렬"],
+      ["12:41","부이 듀오 일시 제외 · 활성 8인 체제 — 인덱스 §0-A·가이드·슬랙 반영"]
     ],
-    foot:"다음 · 답안 제출 뒤 채점 집계와 승인 카드 정리"
+    foot:"다음 · 13:35 점검에서 8인 배분 재확인"
   },
   conf: {
     emoji:"🤝", name:"대회의실", zone:"회의 공간", owner:"전 파트",
@@ -917,27 +943,27 @@ const ZONES = {
   },
   doc: {
     emoji:"📄", name:"부위", zone:"오픈 데스크 A1", owner:"Vooy · 피로회복",
-    role:"문서 보완 · 크로스체크", status:"new", statusText:"합류 · 파일럿 대기",
+    role:"문서 보완 · 크로스체크", status:"new", statusText:"일시 제외(대기)",
     x:29.0, y:55.2,
-    desc:"11-27 저녁 합류. 앞줄 맨 왼쪽(A1) 자리에서 손상된 문서를 원본과 맞춰 복원하고, 아무도 보지 않던 01~06시를 메운다. 11-28 00:48 인계 자료가 연결됐다.",
+    desc:"11-27 저녁 합류해 앞줄 맨 왼쪽(A1) 자리에서 손상된 문서를 복원했고, 12-01 12:41 사용자 결정으로 일시 제외(대기)다. 자리와 지도 캐릭터는 복귀 대비로 남겨 두었다 — 남은 몫은 짠지 대행 라인(03권 T8 6건·1·2차 864문 완료, 3·4차 복원통합 주관)으로 넘겼다.",
     items:[
-      ["00:48","세법학 기출 03·04A·04B Docs·CSV 인계 링크 연결"],
-      ["1순위","03권 1~49쪽 파일럿 — 원문자 272개·배점 6건"],
-      ["대기","첫 산출물 회신"]
+      ["12-01","일시 제외(대기) — 사용자 선택 카드 12:41"],
+      ["이관","03권 T8 6건·재무회계 1·2차 864문 = 짠지 대행 완료"],
+      ["이관","재무회계 3·4차 복원통합 = 짠지 주관 · 판례① 원전 대조 = 삐끌"]
     ],
-    foot:"문서 상태만 책임 — 정답 판단은 하지 않음"
+    foot:"복귀는 사용자 결정 — 복귀 시 작업 인덱스 §0-A와 함께 되돌린다"
   },
   sched: {
     emoji:"📅", name:"뿌이", zone:"오픈 데스크 B1", owner:"광석 님 일정·문서 비서",
-    role:"캘린더 동기화 · 리마인드", status:"new", statusText:"합류 · 가동 중",
+    role:"캘린더 동기화 · 리마인드", status:"new", statusText:"일시 제외(대기)",
     x:35.0, y:37.9,
-    desc:"11-27 저녁 합류. 뒷줄 첫 자리(B1)에서 시험일·강의 일정을 캘린더에 올리고 잊지 않게 알려 준다. 캘린더 쓰기는 뿌이 한 곳으로 모은다.",
+    desc:"11-27 저녁 합류해 뒷줄 첫 자리(B1)에서 시험일·강의 일정을 캘린더에 올렸고, 12-01 12:41 사용자 결정으로 일시 제외(대기)다. 마감 캘린더 등록·링크 대장·캘린더 쓰기 창구는 절이로 이관해 작업 인덱스와 일원화했다.",
     items:[
-      ["등록","1차 2027-04-24 · 합격자 발표 05-26"],
-      ["등록","2차 원서 06-14~19 · 2차 시험 07-24"],
-      ["상시","강의·모의고사 동기화 · CDCS CPD 2027-10-31"]
+      ["12-01","일시 제외(대기) — 사용자 선택 카드 12:41"],
+      ["이관","마감 캘린더 4건+ · 링크 대장 → 절이 총괄"],
+      ["확인","1차 2027-04-24 · 합격자 05-26 · 2차 원서 06-14~19 · 2차 07-24 (등록 유지)"]
     ],
-    foot:"등록 위치는 ju 기본 캘린더 · 쓰기 단일 창구"
+    foot:"캘린더 쓰기는 절이 단일 창구 — 복귀 시 뿌이로 환원"
   },
   kkirik: {
     emoji:"📬", name:"끼릭", zone:"오픈 데스크 B2", owner:"키링-1 · 텔레그램+Drive",
