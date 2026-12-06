@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "created": "2026-12-06",
+  "owner": "piro-hoibok/cta-quiz",
+  "items": [
+    {
+      "id": "sebeop3-1to4-20261206",
+      "topic": "새 교재 3권 처리안 1~4번",
+      "target": "적중1300제 622건 / 객관식 세법 1 707건 / 보류 456건 / 세법 마스터 Q 186건",
+      "issue": "1단계(622건→v29) 실행, 2단계 착수, 보류 (가)안 처리, 세법 마스터 12/17 이후 별도 진행",
+      "options": [
+        "추천안대로 전체 진행"
+      ],
+      "status": "승인완료",
+      "decision_text": "새 교재 3권 처리안 1~4번 모두 추천안대로 진행해 주세요.",
+      "decided_at": "2026-12-06T13:40:00+09:00",
+      "channel": "피클 앱",
+      "grade": "직접",
+      "evidence_links": [
+        "https://drive.google.com/file/d/1KPgtR-IIZDWK5U_bP5Px3CJy-qoWRVut/view",
+        "https://docs.google.com/document/d/1tpd6kWG8FHYSxV4orIfikoRzD6M9glh3"
+      ],
+      "reflected_version": null,
+      "reflected_commit": null
+    },
+    {
+      "id": "finacct-260-1302-20261206",
+      "topic": "finacct-260·1302 유지",
+      "target": "finacct-260, finacct-1302",
+      "issue": "finacct-260 지문 변경·finacct-1302 ④ 원전 복원(v28 반영분) 유지 여부",
+      "options": [
+        "유지"
+      ],
+      "status": "승인완료",
+      "decision_text": "finacct-260 지문 변경·finacct-1302 ④ 원전 복원(v28 반영분)은 유지",
+      "decided_at": "2026-12-06T18:57:00+09:00",
+      "channel": "iMessage",
+      "grade": "직접",
+      "evidence_links": [],
+      "reflected_version": "v28",
+      "reflected_commit": null
+    }
+  ]
+}
