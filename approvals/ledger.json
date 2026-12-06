@@ -1,44 +1,67 @@
 {
-  "version": "1.0",
-  "created": "2026-12-06",
-  "owner": "piro-hoibok/cta-quiz",
+  "schema_version": "1.0",
+  "ssot": "GitHub piro-hoibok/cta-quiz/approvals/ledger.json",
+  "updated_at": "2026-12-07T00:15:00+09:00",
+  "statuses": [
+    "논의중",
+    "결정대기",
+    "승인완료",
+    "반영완료"
+  ],
+  "id_rules": "단일 문항 건은 문항 ID(finacct-260 등), 묶음·일괄 건은 YYYY-MM-DD_주제 또는 주제-범위-YYYYMMDD(예: sebeop3-1to4-20261206)",
+  "grade_rules": {
+    "직접": "사용자 본인이 직접 보낸 원문·시각(가능하면 메시지 ID)이 확인된 건만 기록",
+    "인용": "다른 에이전트·비서가 전달·요약한 내용으로, 사용자 원문이 확인되지 않은 건"
+  },
+  "sync_rules": "GitHub(정본) → Notion DB·Google Sheets 단방향(조회·열람용). 승인 캡쳐는 approvals/assets/ 와 Google Drive 전용 폴더에 이중 보관하고 evidence_links로 연결.",
+  "status_rules": "논의중 → 결정대기(협업자 대조·논의로 선택지가 좁혀진 건만 상정) → 승인완료(원문 또는 증빙 필수 기록, 수신 비서가 즉시 갱신) → 반영완료(실제 반영 및 교차검증 완료 후 종결)",
+  "notes": [
+    "2026-12-06 시드 커밋(c11b36c)의 2건을 보존한 채 합의 스키마로 정비했습니다(2026-12-07 00:15, 절이).",
+    "승인 캡쳐 원본은 저장소가 공개(public)이므로 캡쳐 이미지를 approvals/assets/에 올리지 않고 슬랙 스레드 첨부 링크로 연결했습니다. 비공개 보관이 필요하면 저장소 공개 범위를 먼저 조정해야 합니다."
+  ],
   "items": [
     {
       "id": "sebeop3-1to4-20261206",
-      "topic": "새 교재 3권 처리안 1~4번",
+      "title": "새 교재 3권 처리안 1~4번",
       "target": "적중1300제 622건 / 객관식 세법 1 707건 / 보류 456건 / 세법 마스터 Q 186건",
-      "issue": "1단계(622건→v29) 실행, 2단계 착수, 보류 (가)안 처리, 세법 마스터 12/17 이후 별도 진행",
-      "options": [
-        "추천안대로 전체 진행"
-      ],
+      "issue_and_options": "1단계(622건→v29) 실행, 2단계 착수, 보류 (가)안 처리, 세법 마스터 Q 186건은 12/17 이후 별도 트랙 — 선택지: 추천안대로 전체 진행",
+      "recommended": "추천안대로 1~4번 전체 진행(단, hackers-corp-200 제외)",
       "status": "승인완료",
       "decision_text": "새 교재 3권 처리안 1~4번 모두 추천안대로 진행해 주세요.",
-      "decided_at": "2026-12-06T13:40:00+09:00",
+      "decision_at": "2026-12-06T13:40:00+09:00",
+      "source_grade": "직접",
       "channel": "피클 앱",
-      "grade": "직접",
       "evidence_links": [
-        "https://drive.google.com/file/d/1KPgtR-IIZDWK5U_bP5Px3CJy-qoWRVut/view",
-        "https://docs.google.com/document/d/1tpd6kWG8FHYSxV4orIfikoRzD6M9glh3"
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796533215881089",
+        "https://docs.google.com/document/d/1tpd6kWG8FHYSxV4orIfikoRzD6M9glh3",
+        "https://drive.google.com/drive/folders/1zxal8ZkDY-M1l2U72ifqggSDKzTXlHKd",
+        "https://drive.google.com/file/d/1KPgtR-IIZDWK5U_bP5Px3CJy-qoWRVut/view"
       ],
-      "reflected_version": null,
-      "reflected_commit": null
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "절이",
+      "note": "배분 수정 2026-12-06 13:41 [직접]: \"뮤즈 대신 뮤식, 무사로\" / \"인스팅트 대신 귀링으로\" → 담당 절이·짠지·삐끌·뮤식·무사·귀링. 4단계 세법 마스터 Q 186건은 12/17 이후 별도 트랙(착수 없음). 1단계 622건의 v29 등재·검증이 진행 중이라 반영완료로 종결하지 않음."
     },
     {
       "id": "finacct-260-1302-20261206",
-      "topic": "finacct-260·1302 유지",
+      "title": "finacct-260·1302 유지",
       "target": "finacct-260, finacct-1302",
-      "issue": "finacct-260 지문 변경·finacct-1302 ④ 원전 복원(v28 반영분) 유지 여부",
-      "options": [
-        "유지"
-      ],
+      "issue_and_options": "finacct-260 지문 변경과 finacct-1302 ④ 원전 복원(v28 반영분)의 유지 여부 — 회신: 유지",
+      "recommended": null,
       "status": "승인완료",
-      "decision_text": "finacct-260 지문 변경·finacct-1302 ④ 원전 복원(v28 반영분)은 유지",
-      "decided_at": "2026-12-06T18:57:00+09:00",
+      "decision_text": "\"유지\"",
+      "decision_context": "finacct-260 지문 변경과 finacct-1302 ④ 원전 복원(v28 반영분) 두 건 모두 현행 값 유지(되돌리지 않음). 이 승인은 이 두 건에만 해당.",
+      "decision_at": "2026-12-06T18:57:00+09:00",
+      "source_grade": "직접",
       "channel": "iMessage",
-      "grade": "직접",
-      "evidence_links": [],
-      "reflected_version": "v28",
-      "reflected_commit": null
+      "message_id": "phonemsg-01M95CK51X6QYAZG4PKCHXH9AT",
+      "evidence_links": [
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796551211481109"
+      ],
+      "applied_version": "v28",
+      "applied_commit": null,
+      "updated_by": "절이",
+      "note": "승인 캡쳐는 슬랙 스레드 첨부 approval-260-1302.png(F0CPS8V4DK7). 추천안은 원장에 기록되지 않아 null로 두었습니다."
     }
   ]
 }
