@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "ssot": "GitHub piro-hoibok/cta-quiz/approvals/ledger.json",
-  "updated_at": "2026-12-07T00:15:00+09:00",
+  "updated_at": "2026-12-07T06:30:00+09:00",
   "statuses": [
     "논의중",
     "결정대기",
@@ -13,11 +13,17 @@
     "직접": "사용자 본인이 직접 보낸 원문·시각(가능하면 메시지 ID)이 확인된 건만 기록",
     "인용": "다른 에이전트·비서가 전달·요약한 내용으로, 사용자 원문이 확인되지 않은 건"
   },
-  "sync_rules": "GitHub(정본) → Notion DB·Google Sheets 단방향(조회·열람용). 승인 캡쳐는 approvals/assets/ 와 Google Drive 전용 폴더에 이중 보관하고 evidence_links로 연결.",
+  "approvers": {
+    "@goodfood": "우량식품 (이 원장의 피클 앱 사용자)",
+    "@ksju": "주광석"
+  },
+  "sync_rules": "GitHub(정본) → Notion DB·Google Sheets 단방향(조회·열람). 승인 캡쳐는 Drive 승인캡쳐 폴더를 정본으로 하고 evidence_links로 연결. approvals/assets/에는 공개 가능한 자료만.",
+  "asset_naming": "승인 캡쳐 파일명은 {안건ID}_{YYYYMMDD-HHMMSS}.png (Drive 승인캡쳐 정본 폴더 기준. 한 안건에 여러 장이어도 충돌 없음. 공개 저장소 approvals/assets/에는 공개 가능한 자료만)",
   "status_rules": "논의중 → 결정대기(협업자 대조·논의로 선택지가 좁혀진 건만 상정) → 승인완료(원문 또는 증빙 필수 기록, 수신 비서가 즉시 갱신) → 반영완료(실제 반영 및 교차검증 완료 후 종결)",
   "notes": [
     "2026-12-06 시드 커밋(c11b36c)의 2건을 보존한 채 합의 스키마로 정비했습니다(2026-12-07 00:15, 절이).",
-    "승인 캡쳐 원본은 저장소가 공개(public)이므로 캡쳐 이미지를 approvals/assets/에 올리지 않고 슬랙 스레드 첨부 링크로 연결했습니다. 비공개 보관이 필요하면 저장소 공개 범위를 먼저 조정해야 합니다."
+    "승인 캡쳐 원본은 저장소가 공개(public)이므로 캡쳐 이미지를 approvals/assets/에 올리지 않고 Drive 승인캡쳐 폴더(정본)·슬랙 첨부 링크로 연결했습니다. 비공개 보관이 필요하면 저장소 공개 범위를 먼저 조정해야 합니다.",
+    "2026-12-07 06:30 schema 1.1 — [짠지] 00:22 제안 5건 반영: ① sync_rules를 Drive 정본·assets 공개분만으로 교체 ② approver 필드 추가 ③ 항목 단위 updated_at 추가 ④ 캡쳐 파일명 규칙을 {안건ID}_{YYYYMMDD-HHMMSS}.png로 변경(asset_naming) ⑤ 최상위 updated_at을 이 커밋 시각과 일치."
   ],
   "items": [
     {
@@ -31,6 +37,7 @@
       "decision_at": "2026-12-06T13:40:00+09:00",
       "source_grade": "직접",
       "channel": "피클 앱",
+      "approver": "@goodfood",
       "evidence_links": [
         "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796533215881089",
         "https://docs.google.com/document/d/1tpd6kWG8FHYSxV4orIfikoRzD6M9glh3",
@@ -40,7 +47,8 @@
       "applied_version": null,
       "applied_commit": null,
       "updated_by": "절이",
-      "note": "배분 수정 2026-12-06 13:41 [직접]: \"뮤즈 대신 뮤식, 무사로\" / \"인스팅트 대신 귀링으로\" → 담당 절이·짠지·삐끌·뮤식·무사·귀링. 4단계 세법 마스터 Q 186건은 12/17 이후 별도 트랙(착수 없음). 1단계 622건의 v29 등재·검증이 진행 중이라 반영완료로 종결하지 않음."
+      "updated_at": "2026-12-07T06:30:00+09:00",
+      "note": "배분 수정 2026-12-06 13:41 [직접]: \"뮤즈 대신 뮤식, 무사로\" / \"인스팅트 대신 귀링으로\" → 담당 절이·짠지·삐끌·뮤식·무사·귀링. 4단계 세법 마스터 Q 186건은 12/17 이후 별도 트랙(착수 없음). 1단계 622건의 v29 등재·검증이 진행 중이라 반영완료로 종결하지 않음. 승인자 @goodfood — 12-06 13:40 피클 앱 결정 카드 직접 승인. 보류 처리(카드 3번)의 실제 범위: 456건 표본 90건 검증 후 승격, D1 중복 확정 72건·조각 4건·B3-2 1건(합 77건) 제외, 객관식 37건 재판정 — 원장 초기 시드의 '보류 (가)안 처리'는 이 중 D1 중복 확정분(72건) 제외를 가리킴. 카드의 '12/08 v29 1차' 건수는 1,329건(622+707)으로 표기됨."
     },
     {
       "id": "finacct-260-1302-20261206",
@@ -55,13 +63,15 @@
       "source_grade": "직접",
       "channel": "iMessage",
       "message_id": "phonemsg-01M95CK51X6QYAZG4PKCHXH9AT",
+      "approver": "@ksju",
       "evidence_links": [
         "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796551211481109"
       ],
       "applied_version": "v28",
       "applied_commit": null,
       "updated_by": "절이",
-      "note": "승인 캡쳐는 슬랙 스레드 첨부 approval-260-1302.png(F0CPS8V4DK7). 추천안은 원장에 기록되지 않아 null로 두었습니다."
+      "updated_at": "2026-12-07T06:30:00+09:00",
+      "note": "승인 캡쳐는 슬랙 스레드 첨부 approval-260-1302.png(F0CPS8V4DK7). 추천안은 원장에 기록되지 않아 null로 두었습니다. 승인자 @ksju — 12-06 18:57 iMessage 원문([인스팅트] 전달)."
     }
   ]
 }
