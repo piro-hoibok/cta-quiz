@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "ssot": "GitHub piro-hoibok/cta-quiz/approvals/ledger.json",
-  "updated_at": "2026-12-07T06:30:00+09:00",
+  "updated_at": "2026-12-07T22:30:22+09:00",
   "statuses": [
     "논의중",
     "결정대기",
@@ -23,7 +23,8 @@
   "notes": [
     "2026-12-06 시드 커밋(c11b36c)의 2건을 보존한 채 합의 스키마로 정비했습니다(2026-12-07 00:15, 절이).",
     "승인 캡쳐 원본은 저장소가 공개(public)이므로 캡쳐 이미지를 approvals/assets/에 올리지 않고 Drive 승인캡쳐 폴더(정본)·슬랙 첨부 링크로 연결했습니다. 비공개 보관이 필요하면 저장소 공개 범위를 먼저 조정해야 합니다.",
-    "2026-12-07 06:30 schema 1.1 — [짠지] 00:22 제안 5건 반영: ① sync_rules를 Drive 정본·assets 공개분만으로 교체 ② approver 필드 추가 ③ 항목 단위 updated_at 추가 ④ 캡쳐 파일명 규칙을 {안건ID}_{YYYYMMDD-HHMMSS}.png로 변경(asset_naming) ⑤ 최상위 updated_at을 이 커밋 시각과 일치."
+    "2026-12-07 06:30 schema 1.1 — [짠지] 00:22 제안 5건 반영: ① sync_rules를 Drive 정본·assets 공개분만으로 교체 ② approver 필드 추가 ③ 항목 단위 updated_at 추가 ④ 캡쳐 파일명 규칙을 {안건ID}_{YYYYMMDD-HHMMSS}.png로 변경(asset_naming) ⑤ 최상위 updated_at을 이 커밋 시각과 일치.",
+    "2026-12-07 22:30 — 12/7 승인분 7건 적재(뮤즈): major3·costacct-215·iMessage 13:39·income-134·792번·income-103·income128-vat055. 128·055 결정대기는 21:59 직접 승인으로 해소되어 승인완료로 적재."
   ],
   "items": [
     {
@@ -72,6 +73,169 @@
       "updated_by": "절이",
       "updated_at": "2026-12-07T06:30:00+09:00",
       "note": "승인 캡쳐는 슬랙 스레드 첨부 approval-260-1302.png(F0CPS8V4DK7). 추천안은 원장에 기록되지 않아 null로 두었습니다. 승인자 @ksju — 12-06 18:57 iMessage 원문([인스팅트] 전달)."
+    },
+    {
+      "id": "major3-20261207",
+      "title": "주간 검수 major 3건 적용 (vat-197·taxbasic-150·costacct-215)",
+      "target": "vat-197, taxbasic-150, costacct-215",
+      "issue_and_options": "무사 788번 주간 검수 major 3건 정정 요청 — vat-197 복원(④ 해설 재교체), taxbasic-150 해설 정정, costacct-215 지문 표 복원. 선택지: 3건 모두 적용",
+      "recommended": "3건 모두 적용",
+      "status": "승인완료",
+      "decision_text": "3건 모두 적용해 주세요.",
+      "decision_context": "뮤식 채팅(필명 간손미)에서 위젯 선택. costacct-215 복원 부분은 같은 날 13:24 결정(416 유지, 215 제외)으로 수정됨 — costacct-215-20261207 참조.",
+      "decision_at": "2026-12-07T13:23:00+09:00",
+      "source_grade": "직접",
+      "channel": "피클 앱",
+      "approver": "@ksju",
+      "evidence_links": [
+        "https://drive.google.com/file/d/1v-sOCMtDwMKEl20Lus5-Z_Bm7JiW-G05/view",
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159"
+      ],
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "뮤즈",
+      "updated_at": "2026-12-07T22:30:22+09:00",
+      "note": "은행 반영 완료(12/7: vat-197 해설·key_points 과세기간 종료일 기준 정정, taxbasic-150 해설 정정, costacct-215 지문·해설 복원 → 이후 13:24 결정으로 215 제외 처리). v29 전파 대기. iMessage 14:03 중계(phonemsg-01M97E59M44ZMMG7XQ260XRSTC)는 같은 결정의 증거 전달이라 별도 안건으로 분리하지 않음."
+    },
+    {
+      "id": "costacct-215-20261207",
+      "title": "costacct-215 제외·416 유지",
+      "target": "costacct-215 제외, costacct-416 유지",
+      "issue_and_options": "costacct-215를 복원하면 costacct-416(Q-Net 2025 제62회 2교시 A형 37번, 깨끗한 완성본)과 완전 중복이 됨. 선택지: 416 유지, 215 제외 / 215 복원 유지",
+      "recommended": "416 유지, 215 제외",
+      "status": "승인완료",
+      "decision_text": "416 유지, 215 제외",
+      "decision_context": "뮤식 채팅(필명 간손미)에서 위젯 선택. 13:23 '3건 모두 적용' 결정 중 costacct-215 복원 부분을 수정한 후속 결정.",
+      "decision_at": "2026-12-07T13:24:00+09:00",
+      "source_grade": "직접",
+      "channel": "피클 앱",
+      "approver": "@ksju",
+      "evidence_links": [
+        "https://drive.google.com/file/d/1NfdBvO_k0yge_dfN9T3YUiOoJPHakGfU/view",
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159"
+      ],
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "뮤즈",
+      "updated_at": "2026-12-07T22:30:22+09:00",
+      "note": "은행 반영 완료(12/7 13:49, costacct-215 excluded: true + excluded_reason 기록, costacct-416 활성 유지). v29 전파 대기."
+    },
+    {
+      "id": "imessage-1339-20261207",
+      "title": "iMessage 13:39 승인 3건(상법 67일차 4번 복원·128/055 기존 방식·559 ① 반영)",
+      "target": "상법 67일차 4번, income-128·vat-055, finacct-559",
+      "issue_and_options": "① 상법 67일차 4번 추천안대로 복원 ② 소득세 128·부가세 055 기존 방식 ③ 559 정답 ① 은행 반영",
+      "recommended": null,
+      "status": "승인완료",
+      "decision_text": "상법 67일차 4번 추천안대로 복원 / 소득세 128·부가세 055 기존 방식 / 559 정답 ① 은행 반영",
+      "decision_context": "인스팅트가 iMessage 원문 ID·시각을 제공(쓰기 권한 없어 뮤즈가 적재).",
+      "decision_at": "2026-12-07T13:39:00+09:00",
+      "source_grade": "직접",
+      "channel": "iMessage",
+      "message_id": "phonemsg-01M97CS5R41W5TV69BTZZ4D463",
+      "approver": "@ksju",
+      "evidence_links": [
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159"
+      ],
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "뮤즈",
+      "updated_at": "2026-12-07T22:30:22+09:00",
+      "note": "상법 67일차 4번 문항 ID는 반영 시 은행·발송본 대조로 확정 필요. 559 정답 ①(2018년 제53회 CPA 1차 회계학 6번, 금감원 확정답안) 반영은 v29에서 처리 예정. 128·055 '채점 제외 포함 여부'는 21:59 승인(income128-vat055-20261207)으로 별도 확정됨."
+    },
+    {
+      "id": "income-134-20261207",
+      "title": "income-134 2017년 기준 ③ 유지·2027년 갱신 복습 사용",
+      "target": "income-134",
+      "issue_and_options": "오늘 채점은 2017년 기준 ③ 유지, 문항은 2027년 기준으로 갱신해 복습에 사용, 지상권 (가)/(나) 변형안 분리 논의",
+      "recommended": null,
+      "status": "승인완료",
+      "decision_text": "income-134 오늘 채점 2017년 기준 ③ 유지, 문항은 2027년 기준으로 갱신해 복습에 사용",
+      "decision_context": "인스팅트가 iMessage 원문 ID·시각을 제공(쓰기 권한 없어 뮤즈가 적재). 지상권 (가)/(나) 변형안 분리 논의는 계속 진행.",
+      "decision_at": "2026-12-07T14:01:00+09:00",
+      "source_grade": "직접",
+      "channel": "iMessage",
+      "message_id": "phonemsg-01M97E1R35T9K80DX5Y30E361A",
+      "approver": "@ksju",
+      "evidence_links": [
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159"
+      ],
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "뮤즈",
+      "updated_at": "2026-12-07T22:30:22+09:00",
+      "note": "2017년 기준 ③(₩1,020,000) 유지는 당일 채점에 적용됨. 2027년 갱신 변형안(변형안 B 합계 ₩1,000,000원 성립, 시행령 제184조①·제127조①6호 다목 대조)은 후속 논의 대상."
+    },
+    {
+      "id": "792-variant15-20261207",
+      "title": "792번 변형 15건 권장안 4개 확정",
+      "target": "vat-105·income-145·income-151·income-156·corp-216(1차 병합), income-142 + income-103 정정, taxbasic-017(별도 병합), 미검증 8건(v29.1 이월)",
+      "issue_and_options": "① 검증 완료 5건(vat-105·income-145·income-151·income-156·corp-216) 책 정답대로 1차 병합 ② income-142 책 ③ 39,650,000원 병합 + income-103 정답 ②→③·해설 정정 ③ taxbasic-017 1차 제외, ⑤ 3천만원 정정 후 별도 병합 ④ 미검증 8건(vat-109·110, income-147·152·157·180, corp-238·214) 1차 제외, v29.1로 이월",
+      "recommended": "권장안 4건 그대로 확정",
+      "status": "승인완료",
+      "decision_text": "권장안대로 진행해 주세요.",
+      "decision_context": "뮤식 채팅(필명 간손미) 옵션 선택(21:05). 21:05 캡처만으로는 선택 전송 확인이 안 돼 인스팅트가 재확인 요청 → 22:02 iMessage로 사용자 직접 재확인.",
+      "decision_at": "2026-12-07T21:05:00+09:00",
+      "source_grade": "직접",
+      "channel": "피클 앱",
+      "message_id": "phonemsg-01M989J34N0E2PJRR2SGRAHVFN",
+      "approver": "@ksju",
+      "evidence_links": [
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796645154174789",
+        "https://drive.google.com/file/d/1pma5XoulqkQSIskeKYI2c7OX3xIopHFo/view",
+        "https://drive.google.com/file/d/1xTy1MlSyA8O9AjPpgznPPAwpTYz5ag0z/view"
+      ],
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "뮤즈",
+      "updated_at": "2026-12-07T22:30:22+09:00",
+      "note": "재확인 근거: iMessage phonemsg-01M989J34N0E2PJRR2SGRAHVFN(22:02, 뮤식 권장안 질문 캡처 phonemsg-01M989B7FTF27XHZHGZ876JE0F에 대한 답). 승인 범위=뮤식 권장안 4개. 권장안 ②의 income-103 분리 등재는 21:52에 별도 직접 승인됨(income-103-20261207 참조). v29 1차 병합은 622건에서 9건을 뺀 613건 전제로 내일 진행. 반영완료는 실물 확인 뒤에만 표기."
+    },
+    {
+      "id": "income-103-20261207",
+      "title": "income-103 분리 등재 승인",
+      "target": "income-103(2024년 기준 정정), 2027년 변형본 신규 ID 분리 등재",
+      "issue_and_options": "기존 문항 2024년 기준 정답 ②→③ 39,500,000원 정정 + 2027년 변형본 39,650,000원 신규 ID 분리 등재. 선택지: 분리 등재 승인 / 2024년 기준 문항만 정정하고 변형본 보류",
+      "recommended": "분리 등재",
+      "status": "승인완료",
+      "decision_text": "income-103 분리 등재 승인합니다",
+      "decision_context": "메인 채팅 위젯 선택 + 직접 메시지(21:52). 인스팅트가 21:58 iMessage 캡처(phonemsg-01M989B7FTF27XHZHGZ876JE0F)로 직접 근거 확인.",
+      "decision_at": "2026-12-07T21:52:00+09:00",
+      "source_grade": "직접",
+      "channel": "피클 앱",
+      "approver": "@ksju",
+      "evidence_links": [
+        "https://drive.google.com/file/d/1ZDp1l6MsSO_Et4K0xgeFeVWxDA3t4C3I/view",
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796648334634689"
+      ],
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "뮤즈",
+      "updated_at": "2026-12-07T22:30:22+09:00",
+      "note": "792번 권장안 ②와 동일 건(별도 직접 승인). 2027 변형은 신규 ID로 분리 등재하며, v28 은행의 기존 income-142(키 ④, 별개 문항)와 ID가 겹치지 않도록 주의. 정답 ②→③·해설 정정은 v29 1차 반영 때 처리 예정. income-103의 ③ 값은 39,500,000원 그대로 두고 39,650,000원은 신규 ID 문항으로 등재."
+    },
+    {
+      "id": "income128-vat055-20261207",
+      "title": "income-128·vat-055 원본 채점 제외·변형본 등록",
+      "target": "income-128, vat-055, 변형본 income-402·vat-350",
+      "issue_and_options": "128·055 '채점 제외 포함 여부' — 기존방식대로 원본 채점 제외, 변형본 등록으로 진행",
+      "recommended": "기존방식대로 원본 채점 제외, 변형본 등록",
+      "status": "승인완료",
+      "decision_text": "소득세 128, 부가세 055는 기존방식대로 원본 채점 제외, 변형본 등록으로 진행",
+      "decision_context": "인스팅트가 iMessage 원문 ID·시각을 제공(쓰기 권한 없어 뮤즈가 적재). 13:39 '기존 방식'의 채점 제외 포함 여부를 명시적으로 확인한 건.",
+      "decision_at": "2026-12-07T21:59:00+09:00",
+      "source_grade": "직접",
+      "channel": "iMessage",
+      "message_id": "phonemsg-01M989DHGX36HC08N1WFHCCF30",
+      "approver": "@ksju",
+      "evidence_links": [
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796649753193859"
+      ],
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "뮤즈",
+      "updated_at": "2026-12-07T22:30:22+09:00",
+      "note": "당초 결정대기였으나 21:59 승인으로 해소됨(인스팅트 22:22 정정 요청). 캡처 phonemsg-01M989ESGJD825X1YSS70Z7Q94(22:00) 스레드 첨부. 키·정답 변경은 이 승인 범위 밖. 원본 채점 제외는 12/6 저녁 결정 묶음대로 grading_exclusions에 이미 등록됨."
     }
   ]
 }
