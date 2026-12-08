@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "ssot": "GitHub piro-hoibok/cta-quiz/approvals/ledger.json",
-  "updated_at": "2026-12-08T10:12:13+09:00",
+  "updated_at": "2026-12-08T10:24:00+09:00",
   "statuses": [
     "논의중",
     "결정대기",
@@ -279,8 +279,8 @@
       "applied_version": null,
       "applied_commit": null,
       "updated_by": "뮤즈",
-      "updated_at": "2026-12-08T10:11:00+09:00",
-      "note": "은행 반영 실행 중. 정답 변경 5건의 과거 채점 소급 여부는 발송·채점 기록 대조 후 별도 보고. vat-121은 책 해설 대조 선행 전까지 보류 유지."
+      "updated_at": "2026-12-08T10:24:00+09:00",
+      "note": "은행 반영 완료 (28/28). 정답 변경 5건은 미발송·미채점이라 채점 소급 없음. 043·096은 발송 이력이 있으나 정답 무변경이라 점수 영향 없음, 복습은 복원 선지로 출제. 신규 등재 corp-540·taxbasic-351, finacct-1012 excluded. vat-121 보류 유지. v29 전파 시 포함 예정."
     },
     {
       "id": "taxbasic-017-merge-20261208",
