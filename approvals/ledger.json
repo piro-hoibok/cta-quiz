@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "ssot": "GitHub piro-hoibok/cta-quiz/approvals/ledger.json",
-  "updated_at": "2026-12-08T10:24:00+09:00",
+  "updated_at": "2026-12-08T10:40:00+09:00",
   "statuses": [
     "논의중",
     "결정대기",
@@ -27,7 +27,8 @@
     "2026-12-07 22:30 — 12/7 승인분 7건 적재(뮤즈): major3·costacct-215·iMessage 13:39·income-134·792번·income-103·income128-vat055. 128·055 결정대기는 21:59 직접 승인으로 해소되어 승인완료로 적재.",
     "2026-12-08 10:04 — taxbasic-017 보류 승인 적재(뮤즈): ⑤ 정정 철회, 근거는 시행령 제62조 현행 5천만원(2024.2.29 개정).",
     "2026-12-08 10:08 — 김종육 정정안 28건+보류 1건 전부 승인 적재(뮤즈). 은행 반영 실행 중.",
-    "2026-12-08 10:12 — taxbasic-017 v29 1차 병합 승인 적재(뮤즈). v29 1차 613건→614건."
+    "2026-12-08 10:12 — taxbasic-017 v29 1차 병합 승인 적재(뮤즈). v29 1차 613건→614건.",
+    "2026-12-08 10:40 — 12/7 승인분 대조·보강(클로드CTA): 7건 시각·원문·메시지 ID 일치 확인, 비공개 캡쳐 폴더 링크 3건 보강, 폴더 보관·공유 범위 결정 2건(인용) 추가. 13:39 iMessage 3건(approval-1207.png)·income-134·income-103 캡쳐는 폴더 미업로드 확인(Slack 원문 링크만 연결)."
   ],
   "items": [
     {
@@ -92,13 +93,14 @@
       "approver": "@ksju",
       "evidence_links": [
         "https://drive.google.com/file/d/1v-sOCMtDwMKEl20Lus5-Z_Bm7JiW-G05/view",
-        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159"
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159",
+        "https://drive.google.com/file/d/1mYkx_suP4IpR8aHvlPqEWZXs6agaH7xO/view"
       ],
       "applied_version": null,
       "applied_commit": null,
-      "updated_by": "뮤즈",
-      "updated_at": "2026-12-07T22:30:22+09:00",
-      "note": "은행 반영 완료(12/7: vat-197 해설·key_points 과세기간 종료일 기준 정정, taxbasic-150 해설 정정, costacct-215 지문·해설 복원 → 이후 13:24 결정으로 215 제외 처리). v29 전파 대기. iMessage 14:03 중계(phonemsg-01M97E59M44ZMMG7XQ260XRSTC)는 같은 결정의 증거 전달이라 별도 안건으로 분리하지 않음."
+      "updated_by": "클로드CTA",
+      "updated_at": "2026-12-08T10:40:00+09:00",
+      "note": "은행 반영 완료(12/7: vat-197 해설·key_points 과세기간 종료일 기준 정정, taxbasic-150 해설 정정, costacct-215 지문·해설 복원 → 이후 13:24 결정으로 215 제외 처리). v29 전파 대기. iMessage 14:03 중계(phonemsg-01M97E59M44ZMMG7XQ260XRSTC)는 같은 결정의 증거 전달이라 별도 안건으로 분리하지 않음. [12/8 보강] 비공개 승인캡쳐 폴더 내 캡쳐(788번_3건_적용_승인_20261207_1323.png) 링크 추가 — 기존 링크는 같은 화면의 Drive 루트 사본."
     },
     {
       "id": "costacct-215-20261207",
@@ -115,13 +117,14 @@
       "approver": "@ksju",
       "evidence_links": [
         "https://drive.google.com/file/d/1NfdBvO_k0yge_dfN9T3YUiOoJPHakGfU/view",
-        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159"
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796647434954159",
+        "https://drive.google.com/file/d/1TfCnIx6uxIgxo7qI4ypgqZrE6IW1eBUh/view"
       ],
       "applied_version": null,
       "applied_commit": null,
-      "updated_by": "뮤즈",
-      "updated_at": "2026-12-07T22:30:22+09:00",
-      "note": "은행 반영 완료(12/7 13:49, costacct-215 excluded: true + excluded_reason 기록, costacct-416 활성 유지). v29 전파 대기."
+      "updated_by": "클로드CTA",
+      "updated_at": "2026-12-08T10:40:00+09:00",
+      "note": "은행 반영 완료(12/7 13:49, costacct-215 excluded: true + excluded_reason 기록, costacct-416 활성 유지). v29 전파 대기. [12/8 보강] 비공개 승인캡쳐 폴더 내 캡쳐(788번_416유지_215제외_승인_20261207_1324.png) 링크 추가 — 기존 링크는 같은 화면의 Drive 루트 사본."
     },
     {
       "id": "imessage-1339-20261207",
@@ -232,13 +235,14 @@
       "message_id": "phonemsg-01M989DHGX36HC08N1WFHCCF30",
       "approver": "@ksju",
       "evidence_links": [
-        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796649753193859"
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796649753193859",
+        "https://drive.google.com/file/d/1LCmIvw0riwnOpMX39WM1DuI5fj4K5Sc5/view"
       ],
       "applied_version": null,
       "applied_commit": null,
-      "updated_by": "뮤즈",
-      "updated_at": "2026-12-07T22:30:22+09:00",
-      "note": "당초 결정대기였으나 21:59 승인으로 해소됨(인스팅트 22:22 정정 요청). 캡처 phonemsg-01M989ESGJD825X1YSS70Z7Q94(22:00) 스레드 첨부. 키·정답 변경은 이 승인 범위 밖. 원본 채점 제외는 12/6 저녁 결정 묶음대로 grading_exclusions에 이미 등록됨."
+      "updated_by": "클로드CTA",
+      "updated_at": "2026-12-08T10:40:00+09:00",
+      "note": "당초 결정대기였으나 21:59 승인으로 해소됨(인스팅트 22:22 정정 요청). 캡처 phonemsg-01M989ESGJD825X1YSS70Z7Q94(22:00) 스레드 첨부. 키·정답 변경은 이 승인 범위 밖. 원본 채점 제외는 12/6 저녁 결정 묶음대로 grading_exclusions에 이미 등록됨. [12/8 보강] 비공개 승인캡쳐 폴더 내 캡쳐(income128_vat055_승인_20261207_2159.png, iMessage 답장 '기존방식대로 원본 채점 제외, 변형본 등록으로 진행', 읽음 오후 9:59) 링크 추가."
     },
     {
       "id": "taxbasic-017-hold-20261208",
@@ -302,6 +306,50 @@
       "updated_by": "뮤즈",
       "updated_at": "2026-12-08T10:13:00+09:00",
       "note": "병합 사양: ⑤ 원문 유지(단독심리 5천만원, 시행령 제62조 현행), 정답 ③ 단일. 병합 실행은 v29 1차 병합 작업(뮤식 취합)에서 반영, 반영완료는 실물 확인 후 표기."
+    },
+    {
+      "id": "capture-folder-private-20261207",
+      "title": "승인 캡쳐 보관: 비공개 위치(B안) 선택",
+      "target": "Drive 통합승인원장_승인캡쳐 폴더(1iA3mSAyDOVGJftvxy-Ffemx6PO8rdmLb)",
+      "issue_and_options": "승인 캡쳐 보관 위치 — B안: 비공개 위치에 생성 후 업로드 대기(링크 공개 차단)",
+      "decision_text": "B안(비공개 위치에 생성 후 업로드 대기 — 링크 공개 차단)",
+      "decision_context": "[짠지] 12/7 10:49 슬랙 공지가 '광석 님이 결정 카드에서 B안을 선택'했다고 전함. 사용자 원문·선택 시각은 열람하지 못함.",
+      "evidence_links": [
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796608182925819"
+      ],
+      "note": "[근거 불충분 - 확인 불가] 결정 카드 원문과 선택 시각은 확인하지 못해 decision_at을 null로 둠(10:49 이전 결정). 이후 12/8 사용자 지시로 폴더는 '링크가 있는 모든 사용자' 접근으로 개방됨(원문은 이 건과 별도 기록 필요).",
+      "status": "승인완료",
+      "decision_at": null,
+      "source_grade": "인용",
+      "channel": "슬랙",
+      "approver": "@ksju",
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "클로드CTA",
+      "updated_at": "2026-12-08T10:40:00+09:00",
+      "recommended": null
+    },
+    {
+      "id": "capture-folder-share4-20261207",
+      "title": "승인 캡쳐 폴더: 절이·삐끌·뮤즈·인스팅트 4인에게 개별 초대로 열기",
+      "target": "Drive 통합승인원장_승인캡쳐 폴더 공유 범위",
+      "issue_and_options": "캡쳐 폴더를 어느 협업자에게 열지 — 4인 모두에게 계정 개별 초대(링크 공개 없이)",
+      "decision_text": "절이·삐끌·뮤즈·인스팅트 네 명 모두에게 여는 것으로 정함(링크 공개 없이 계정 개별 초대)",
+      "decision_context": "[무사] 12/7 13:23:24 슬랙 전달('광석님이 … 정하셨습니다'). 사용자 원문은 열람하지 못함.",
+      "evidence_links": [
+        "https://pirohoibokcta.slack.com/archives/C0CAJG3GC8G/p1796617404227479"
+      ],
+      "note": "[근거 불충분 - 확인 불가] 사용자 결정 원문·시각 미확인(13:23은 전달 글 시각). 삐끌·절이는 소유 계정 사용으로 초대 불필요(14:17·14:37 보고).",
+      "status": "승인완료",
+      "decision_at": null,
+      "source_grade": "인용",
+      "channel": "슬랙",
+      "approver": "@ksju",
+      "applied_version": null,
+      "applied_commit": null,
+      "updated_by": "클로드CTA",
+      "updated_at": "2026-12-08T10:40:00+09:00",
+      "recommended": null
     }
   ]
 }
