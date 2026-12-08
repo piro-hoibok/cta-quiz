@@ -251,11 +251,13 @@
       "source_grade": "직접",
       "channel": "피클 앱",
       "approver": "@ksju",
-      "evidence_links": [],
+      "evidence_links": [
+        "https://drive.google.com/file/d/1YIJY5GD0DdtLhGlYirkUKjLeD5dqkFUi/view"
+      ],
       "applied_version": null,
       "applied_commit": null,
       "updated_by": "뮤즈",
-      "updated_at": "2026-12-08T10:04:37+09:00",
+      "updated_at": "2026-12-08T10:11:00+09:00",
       "note": "792번 권장안 ③의 ⑤ 정정 부분만 철회. taxbasic-017은 별도 병합 트랙에서 ⑤ 원문 유지로 재검토하고, v29 1차는 613건 그대로 진행(017 미포함). ③ 단일 정답으로 1차에 바로 병합하는 안(614건)은 별도 결정 대기."
     },
     {
@@ -270,11 +272,13 @@
       "source_grade": "직접",
       "channel": "피클 앱",
       "approver": "@ksju",
-      "evidence_links": [],
+      "evidence_links": [
+        "https://drive.google.com/file/d/1N-uckUnn12zjrMvh6ZBPYzyv5JhNnRb2/view"
+      ],
       "applied_version": null,
       "applied_commit": null,
       "updated_by": "뮤즈",
-      "updated_at": "2026-12-08T10:08:27+09:00",
+      "updated_at": "2026-12-08T10:11:00+09:00",
       "note": "은행 반영 실행 중. 정답 변경 5건의 과거 채점 소급 여부는 발송·채점 기록 대조 후 별도 보고. vat-121은 책 해설 대조 선행 전까지 보류 유지."
     }
   ]
