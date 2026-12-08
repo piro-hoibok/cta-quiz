@@ -294,11 +294,13 @@
       "source_grade": "직접",
       "channel": "피클 앱",
       "approver": "@ksju",
-      "evidence_links": [],
+      "evidence_links": [
+        "https://drive.google.com/file/d/1lwYIGxAo2AzOqTmVYf_9gijA2X5aVXt9/view"
+      ],
       "applied_version": null,
       "applied_commit": null,
       "updated_by": "뮤즈",
-      "updated_at": "2026-12-08T10:12:13+09:00",
+      "updated_at": "2026-12-08T10:13:00+09:00",
       "note": "병합 사양: ⑤ 원문 유지(단독심리 5천만원, 시행령 제62조 현행), 정답 ③ 단일. 병합 실행은 v29 1차 병합 작업(뮤식 취합)에서 반영, 반영완료는 실물 확인 후 표기."
     }
   ]
